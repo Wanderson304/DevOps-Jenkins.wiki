@@ -6,4 +6,4 @@
 
 **Outros**
 
-[Install SSL Certificates on Jenkins(https://infotechys.com/install-ssl-certificates-on-jenkins/) - [[TOP]] <br>
+[Install SSL Certificates on Jenkins](https://infotechys.com/install-ssl-certificates-on-jenkins/) - [[TOP]] <br>
