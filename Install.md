@@ -1,6 +1,8 @@
 **Install**
 
 [How To Install Jenkins on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-20-04) <br>
+[Instalar Jenkins no RHEL9 ou CentOS9](https://infotechys.com/install-jenkins-on-rhel9-or-centos9/) <br>
+[Como instalar o Jenkins no CentOS ou Rocky Linux](https://phoenixnap.com/kb/how-to-install-jenkins-on-centos-8) - [[Funciona]]<br>
 
 **Outros**
 
