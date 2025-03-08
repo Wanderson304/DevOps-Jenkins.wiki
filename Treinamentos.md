@@ -9,11 +9,11 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 4 - [Tudo Sobre JENKINS](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D) <br>
 
 4.1 - [Entrega Contínua com Jenkins e Docker](https://www.youtube.com/watch?v=icBhsDUBql0) - OK <br>
-4.1 -  [Jenkins - Visão Geral](https://www.youtube.com/watch?v=HTiBniOh5BA&list=PLTrdVNV4fJxclN4QxUyNzSzQOsGGS3qCT) - OK<br>
-4.1 -  [Curso Jenkins](https://www.youtube.com/watch?v=8wiecidPF8A&list=PLxebQdKU_M1UZgnz5QofOlal5_qW2XZDC) <br>
-4.1 -  [Jenkins básico para Sysadmins e Developers](https://www.udemy.com/course/curso-online-jenkins-basico-sysadmins-developers/) <br>
-4.1 -  [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
-6 - [Dê um salto em sua carreira profissional aprendendo a implantar uma das melhores ferramentas de CI do mercado](https://www.udemy.com/course/curso-online-jenkins-basico-sysadmins-developers/) <br>
+4.1 - [Jenkins - Visão Geral](https://www.youtube.com/watch?v=HTiBniOh5BA&list=PLTrdVNV4fJxclN4QxUyNzSzQOsGGS3qCT) - OK<br>
+4.1 - [Curso Jenkins](https://www.youtube.com/watch?v=8wiecidPF8A&list=PLxebQdKU_M1UZgnz5QofOlal5_qW2XZDC) <br>
+4.1 - [Jenkins básico para Sysadmins e Developers](https://www.udemy.com/course/curso-online-jenkins-basico-sysadmins-developers/) <br>
+4.1 - [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
+5.0 - [Jenkins master](https://uday.com.br/cursos/) <br>
 
 __Erros__
 
