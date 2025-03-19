@@ -35,4 +35,10 @@ __Erros__
 [How To Set Up Continuous Integration Pipelines in Jenkins on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-continuous-integration-pipelines-in-jenkins-on-ubuntu-22-04) <br>
 
 
+**Instalação**
+
+[Instalar Jenkins via Docker](https://github.com/jenkinsci/docker/blob/master/README.md) <br>
+
+docker run -p 8080:8080 -p 50000:50000 --restart=on-failure -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts-jdk17
+
 
