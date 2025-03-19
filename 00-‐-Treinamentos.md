@@ -3,8 +3,8 @@
 
 Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/wiki/3.1-Jenkins)
 
-1 - [Jenkins: O mínimo que você precisa saber](https://www.youtube.com/watch?v=8OfhS5f7jIY) <br>
-2 - [O básico de Pipelines CI/CD com Jenkins](https://www.youtube.com/watch?v=O6y27_Ol25g) <br>
+1 - [Jenkins: O mínimo que você precisa saber](https://www.youtube.com/watch?v=8OfhS5f7jIY) - ok<br>
+2 - [O básico de Pipelines CI/CD com Jenkins](https://www.youtube.com/watch?v=O6y27_Ol25g) - ... <br>
 3 - [Como criar pipeline CI/CD com Jenkins e Kubernetes](https://www.youtube.com/watch?v=PxdsFL4NDfM) <br>
 4 - [Tudo Sobre JENKINS](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D) <br>
 
