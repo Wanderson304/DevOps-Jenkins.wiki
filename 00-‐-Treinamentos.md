@@ -26,6 +26,7 @@ __Erros__
 [**How to install Jenkins on Ubuntu 20.04**](https://linuxhint.com/install-jenkins-on-ubuntu/#:~:text=Jenkins%20can%20be%20installed%20on,your%20Ubuntu%2020.04%20system%20yet.) <br>
 [INSTALANDO E CONFIGURANDO O JENKINS](https://www.youtube.com/watch?v=dd_OYeUDZSw) <br>
 [How To Install Jenkins on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-20-04) <b>
+[How to completely uninstall Java?](https://askubuntu.com/questions/84483/how-to-completely-uninstall-java) <br>
 
 **Projetos**
 
