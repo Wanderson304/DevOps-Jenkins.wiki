@@ -6,7 +6,7 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 1 - [Jenkins: O mínimo que você precisa saber](https://www.youtube.com/watch?v=8OfhS5f7jIY) - OK <br>
 2 - [O básico de Pipelines CI/CD com Jenkins](https://www.youtube.com/watch?v=O6y27_Ol25g) - OK<br>
 3 - [Como criar pipeline CI/CD com Jenkins e Kubernetes](https://www.youtube.com/watch?v=PxdsFL4NDfM) - ok<br>
-4 - [Tudo Sobre JENKINS](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D) - [[BASE]] - Aula 06 - ... <br>
+4 - [Tudo Sobre JENKINS](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D) - [[BASE]] - Aula 07 - ... <br>
 
 4.1 - [Entrega Contínua com Jenkins e Docker](https://www.youtube.com/watch?v=icBhsDUBql0) - OK <br>
 4.1 - [Jenkins - Visão Geral](https://www.youtube.com/watch?v=HTiBniOh5BA&list=PLTrdVNV4fJxclN4QxUyNzSzQOsGGS3qCT) - OK<br>
