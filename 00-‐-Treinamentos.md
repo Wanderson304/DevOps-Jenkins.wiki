@@ -14,6 +14,9 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 
 4.1 - [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
 5.0 - [Jenkins master](https://uday.com.br/id/jenkins-mastery-domine-a-automacao-ci-cd-na-pratica/) <br>
+
+Faça a certificação [Jenkins: Essentials]() <br>
+
 5.1 - [The Complete Jenkins DevOps CI/CD Pipeline Bootcamp](https://www.udemy.com/course/continous-integration-jenkins-pipelines/?couponCode=2021PM25) <br>
 5.2 - [Jenkins CI/CD Bootcamp| 25+ Jenkinsfile| Real Projects| 2025](https://www.udemy.com/course/jenkins-cicd-25-jenkinsfile-3-projects-interview-prep/?couponCode=2021PM25) <br>
 
