@@ -1,5 +1,8 @@
 **Certificações**
 
+No momento existe apenas uma certificação: _Certified Jenkins Engineer_
+Os passos abaixo são cursos oficiais. <br>
+
 [Mapa de certificações](https://www.cloudbees.com/cloudbees-university/training-certifications/jenkins) <br>
 
 **Jenkins: Essentials** <br>
