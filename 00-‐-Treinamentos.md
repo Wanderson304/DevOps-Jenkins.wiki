@@ -13,7 +13,6 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 4.1 - [O que é Jenkins | Guia prático para começar com Jenkins](https://www.youtube.com/watch?v=mvtVL5eivzo) <br>
 
 4.1 - [Curso Jenkins](https://www.youtube.com/watch?v=8wiecidPF8A&list=PLxebQdKU_M1UZgnz5QofOlal5_qW2XZDC) <br>
-4.1 - [Jenkins básico para Sysadmins e Developers](https://www.udemy.com/course/curso-online-jenkins-basico-sysadmins-developers/) <br>
 4.1 - [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
 5.0 - [Jenkins master](https://uday.com.br/cursos/) <br>
 
