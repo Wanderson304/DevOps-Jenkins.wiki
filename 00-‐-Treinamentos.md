@@ -1,7 +1,7 @@
 
 **Treinamentos**
 
-Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/wiki/3.1-Jenkins)
+Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/wiki/3.1--%E2%80%90-Jenkins)
 
 1 - [Jenkins: O mínimo que você precisa saber](https://www.youtube.com/watch?v=8OfhS5f7jIY) - OK <br>
 2 - [O básico de Pipelines CI/CD com Jenkins](https://www.youtube.com/watch?v=O6y27_Ol25g) - OK<br>
