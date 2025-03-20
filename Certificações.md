@@ -2,29 +2,25 @@
 
 [Mapa de certificações](https://www.cloudbees.com/cloudbees-university/training-certifications/jenkins) <br>
 
-**Jenkins: Essentials**
-
+**Jenkins: Essentials** <br>
 [Detalhes](https://www.cloudbees.com/cloudbees-university/training-certifications/jenkins) <br>
 
 [????]() <br>
 [????]() <br>
 
-**Jenkins: Administration**
-
+**Jenkins: Administration** <br>
 [Detalhes](https://www.cloudbees.com/cloudbees-university/training-certifications/jenkins) <br>
 
 [????]() <br>
 [????]() <br>
 
-**Jenkins: Pipelines**
-
+**Jenkins: Pipelines** <br>
 [Detalhes](https://www.cloudbees.com/cloudbees-university/training-certifications/jenkins) <br>
 
 [????]() <br>
 [????]() <br>
 
-**Jenkins: Pipelines Advanced**
-
+**Jenkins: Pipelines Advanced**<br>
 [Detalhes](https://www.cloudbees.com/cloudbees-university/training-certifications/jenkins) <br>
 
 [????]() <br>
