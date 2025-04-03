@@ -6,11 +6,11 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 1 - [Jenkins: O mínimo que você precisa saber](https://www.youtube.com/watch?v=8OfhS5f7jIY) - OK <br>
 2 - [O básico de Pipelines CI/CD com Jenkins](https://www.youtube.com/watch?v=O6y27_Ol25g) - OK<br>
 3 - [Como criar pipeline CI/CD com Jenkins e Kubernetes](https://www.youtube.com/watch?v=PxdsFL4NDfM) - ok<br>
-4 - [Tudo Sobre JENKINS](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D) - [[BASE]] - Aula 18 - 00:05 <br>
+4 - [Tudo Sobre JENKINS](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D) - [[BASE]] - OK <br>
 
 4.1 - [Entrega Contínua com Jenkins e Docker](https://www.youtube.com/watch?v=icBhsDUBql0) - OK <br>
 4.1 - [Jenkins - Visão Geral](https://www.youtube.com/watch?v=HTiBniOh5BA&list=PLTrdVNV4fJxclN4QxUyNzSzQOsGGS3qCT) - OK<br>
-4.1 - [O que é Jenkins | Guia prático para começar com Jenkins](https://www.youtube.com/watch?v=mvtVL5eivzo) <br>
+4.1 - [O que é Jenkins | Guia prático para começar com Jenkins](https://www.youtube.com/watch?v=mvtVL5eivzo)  - ... <br>
 4.1 - [Pipeline para infraestrutura com Jenkins + Terraform + AWS](https://www.youtube.com/watch?v=fp-Byl-SqVY) <br>
 4.1 - [Terraform with Jenkins – How to Manage Workflows](https://spacelift.io/blog/terraform-jenkins) <br>
 
