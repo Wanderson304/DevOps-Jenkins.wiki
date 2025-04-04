@@ -12,9 +12,11 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 4.1 - [Jenkins - Visão Geral](https://www.youtube.com/watch?v=HTiBniOh5BA&list=PLTrdVNV4fJxclN4QxUyNzSzQOsGGS3qCT) - OK<br>
 4.1 - [O que é Jenkins | Guia prático para começar com Jenkins](https://www.youtube.com/watch?v=mvtVL5eivzo) - [[BASE]] - OK <br>
 4.1 - [Pipeline para infraestrutura com Jenkins + Terraform + AWS](https://www.youtube.com/watch?v=fp-Byl-SqVY) - ... <br>
-4.1 - [Terraform with Jenkins – How to Manage Workflows](https://spacelift.io/blog/terraform-jenkins) <br>
+4.2 - [Learn Jenkins! Complete Jenkins Course - Zero to Hero](https://www.youtube.com/watch?v=6YZvp2GwT0A) <br>
+4.3 - [NODEJS e REACT em servidor com automação usando JENKINS](https://www.youtube.com/watch?v=W2q4vFzj3gU) <br>
+4.4 - [Terraform with Jenkins – How to Manage Workflows](https://spacelift.io/blog/terraform-jenkins) <br>
 
-4.1 - [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
+4.5 - [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
 5.0 - [Jenkins master](https://uday.com.br/id/jenkins-mastery-domine-a-automacao-ci-cd-na-pratica/) <br>
 
 5.1 - [The Complete Jenkins DevOps CI/CD Pipeline Bootcamp](https://www.udemy.com/course/continous-integration-jenkins-pipelines/?couponCode=2021PM25) <br>
