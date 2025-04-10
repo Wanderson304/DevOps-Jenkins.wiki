@@ -15,6 +15,7 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 4.2 - [Learn Jenkins! Complete Jenkins Course - Zero to Hero](https://www.youtube.com/watch?v=6YZvp2GwT0A) <br>
 4.3 - [NODEJS e REACT em servidor com automação usando JENKINS](https://www.youtube.com/watch?v=W2q4vFzj3gU) <br>
 4.4 - [Terraform with Jenkins – How to Manage Workflows](https://spacelift.io/blog/terraform-jenkins) <br>
+4.4 - [How to Deploy EKS Cluster on AWS Using Terraform ? | Automated Using Jenkins CICD Pipeline](https://www.youtube.com/watch?v=q6tjkmX_DPM&t=74s) <br>
 
 4.5 - [Jenkins em larga escala via Docker e Kubernetes](https://www.udemy.com/course/missao-devops-jenkins-em-larga-escala-docker-e-kubernetes/) <br>
 5.0 - [Jenkins master](https://uday.com.br/id/jenkins-mastery-domine-a-automacao-ci-cd-na-pratica/) <br>
