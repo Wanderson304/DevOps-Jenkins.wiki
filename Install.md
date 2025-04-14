@@ -10,6 +10,7 @@
 
 **Outros**
 
+[How to Install Java on CentOS 9](https://reintech.io/blog/install-java-centos-9) <br>
 [Install SSL Certificates on Jenkins](https://infotechys.com/install-ssl-certificates-on-jenkins/) - [[TOP]] <br>
 
 **Comandos**
