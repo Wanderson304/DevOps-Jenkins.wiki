@@ -4,6 +4,10 @@
 [Instalar Jenkins no RHEL9 ou CentOS9](https://infotechys.com/install-jenkins-on-rhel9-or-centos9/) <br>
 [Como instalar o Jenkins no CentOS ou Rocky Linux](https://phoenixnap.com/kb/how-to-install-jenkins-on-centos-8) - [[Funciona]]<br>
 
+**Unistall**
+
+[How can I remove jenkins completely from linux](https://stackoverflow.com/questions/38604715/how-can-i-remove-jenkins-completely-from-linux)<br>
+
 **Outros**
 
 [Install SSL Certificates on Jenkins](https://infotechys.com/install-ssl-certificates-on-jenkins/) - [[TOP]] <br>
