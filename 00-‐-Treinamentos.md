@@ -25,8 +25,8 @@ Associado a [DevOps-Gera/Jenkins](https://github.com/Wanderson304/DevOps-Geral/w
 
 **Formação oficial | CloudBees | Jenaks**
 
-[Jenks: Essenctial](https://university.cloudbees.com/path/jenkins-community-training-certification) <br>
-[Jenks: Administration](https://university.cloudbees.com/path/jenkins-community-training-certification) <br>
+[Jenks: Essenctial](https://university.cloudbees.com/path/jenkins-community-training-certification) - OK<br>
+[Jenks: Administration](https://university.cloudbees.com/path/jenkins-community-training-certification) - ... <br>
 [Jenks: Pipelines](https://university.cloudbees.com/path/jenkins-community-training-certification) <br>
 [Jenks: Pipelines Advanced](https://university.cloudbees.com/path/jenkins-community-training-certification) <br>
 
