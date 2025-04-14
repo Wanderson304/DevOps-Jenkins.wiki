@@ -7,3 +7,8 @@
 **Outros**
 
 [Install SSL Certificates on Jenkins](https://infotechys.com/install-ssl-certificates-on-jenkins/) - [[TOP]] <br>
+
+**Comandos**
+
+Definir versão do java
+- update-alternatives --config java
